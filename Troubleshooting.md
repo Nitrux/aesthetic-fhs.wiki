@@ -15,7 +15,7 @@ afhs list
 Also verify that the configured path exists and that the configuration was
 loaded after the desired filesystem mounts were available.
 
-## 3. afhs reports “Operation not permitted”
+## 3. afhs reports "Operation not permitted"
 
 The caller lacks `CAP_SYS_ADMIN`. Run the command from the privileged Nitrux
 boot integration or grant the operation only to the intended administrator.
