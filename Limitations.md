@@ -2,7 +2,7 @@ Aesthetic FHS changes directory presentation, so specific limitations apply.
 
 ## 1. Presentation Only
 
-Hidden entries are omitted from directory enumeration. A process that knows a
+Directory enumeration omits hidden entries. A process that knows a
 path can still access it, and normal filesystem permissions continue to apply.
 
 ## 2. Kernel Support Is Required
